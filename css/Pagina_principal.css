@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(252, 246, 239);
+    color: rgb(42, 23, 19);
+}
+
+h1,
+h2,
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+.topo {
+    background-color: rgb(58, 31, 26);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    height: 16px;
+}
+
+.logo {
+    font-size: 30px;
+}
+
+.topo nav a {
+    margin-left: 30px;
+}
+
+.hero {
+    background-color: rgb(247, 236, 225);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 32px 40px 40px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.botao {
+   display: inline-block;
+    background-color: rgb(166, 75, 47);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 12px 32px;
+    border-radius: 4px;
+}
+
+.foto {
+    display: grid;
+    place-items: center;
+    font-size: 60px;
+    background-color: rgb(247, 236, 225);
+}
+
+.foto2 {
+    height: 300px;
+    border-radius: 12px;
+}
+
+.balão_da_foto {
+    height: 150px;
+}
+
+.sobre {
+    background-color: rgb(235, 203, 166);
+    text-align: center;
+    padding: 40px 20px;
+
+}
+
+.sobre h2 {
+    font-size: 44px;
+    margin-bottom: 10px;
+
+}
+
+.sobre p {
+    font-size: 19px
+}
+
+.destaques {
+    text-align: center;
+    padding: 40px 20px 48px;
+}
+
+.destaques h2 {
+    font-size: 44px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 28px auto 0;
+    text-align: left;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid rgb(221, 210, 198);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.texto_do_card {
+    padding: 12px 20px 18px;
+}
+
+.card h3 {
+    font-size: 24px;
+}
+
+.visite {
+    background-color: rgb(160, 76, 53);
+    color: white;
+    text-align: center;
+    padding: 40px
+}
+
+.visite h2 {
+    font-size: 40px;
+    font-weight: bold;
+
+}
+
+.visite p {
+    font-size: 20px;
+
+}
+
+.footer_section {
+    background-color: rgb(58, 31, 26);
+    text-align: center;
+    padding: 26px;
+    color: white;
+}

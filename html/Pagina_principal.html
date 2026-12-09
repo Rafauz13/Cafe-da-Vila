@@ -7,15 +7,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Café da Vila</title>
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\Desenvolvimento\Cafe-da-Vila\css\Pagina_principal.css">
 </head>
 
 <body>
-    <header>
-        <h1>Café da Vila</h1>
+    <header class="topo">
+        <h2 class="logo">Café da Vila</h2>
+        <nav>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#destaques">Destaques</a>
+            <a href="#visite">Visie-nós</a>
+        </nav>
     </header>
 
     <main>
-        
+
+        <section class="hero">
+           <div>
+                <h1>Uma pausa para um bom café</h1>
+                <p>Cafés especiais e quitutes feitos na casa.</p>
+                <a class="botao" href="#destaques">Ver destaques</a>
+            </div>
+            <div class="foto foto2">
+                <img src="C:\Users\AULA\Desktop\Desenvolvimento\img\0e02a9a1-4524-4dac-8f35-935a2c33e444.jpg" width="500">
+            </div>
+        </section>
+
+        <section>
+            <div class="sobre" id="sobre">
+                <h2>Sobre nós</h2>
+                <p>Somos uma cafeteria de bairro. Aqui, o café e feito na hora.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="destaques" id="destaques">
+                <h2>Destaques da Casa</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="foto balão_da_foto">
+                            <img src="C:\Users\AULA\Desktop\Desenvolvimento\img\aa24cf43-fc8c-4b62-95d7-ccd7b1feb187.jpg"
+                                width="400">
+                        </div>
+                        <div class="texto_do_card">
+                            <h3>Café coado</h3>
+                            <p>Preparado na hora.</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="foto balão_da_foto">
+                            <img src="C:\Users\AULA\Desktop\Desenvolvimento\img\8d2569cc-a0f4-440a-937c-15555f5b0278.jpg"
+                                width="400">
+                        </div>
+                        <div class="texto_do_card">
+                            <h3>Cappuccino</h3>
+                            <p>Cremoso, com canela.</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="foto balão_da_foto">
+                            <img src="C:\Users\AULA\Desktop\Desenvolvimento\img\e411c4ff-1b08-42c6-ae8b-ad798f2bce3e.jpg"
+                                width="400">
+                        </div>
+                        <div class="texto_do_card">
+                            <h3>Bolo caseiro</h3>
+                            <p>Um sabor diferente por dia.</p>
+                        </div>
+                    </article>
+                </div>
+        </section>
+
+        <section class="visite" id="visite">
+            <h2>Visite-nos</h2>
+            <p>Rua das flores, 120</p>
+            <p>Segunda a sábado, das 8h às 18h</p>
+        </section>
     </main>
+    <footer class="footer_section">
+        <p>©2026 Café Vila</p>
+    </footer>
 </body>
+
 </html>

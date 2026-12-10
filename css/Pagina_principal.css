@@ -142,11 +142,12 @@ a {
 .visite h2 {
     font-size: 40px;
     font-weight: bold;
+    height: 55px;
 
 }
 
 .visite p {
-    font-size: 20px;
+    font-size: 25px;
 
 }
 
@@ -155,4 +156,5 @@ a {
     text-align: center;
     padding: 26px;
     color: white;
+    font-size: 18px;
 }
